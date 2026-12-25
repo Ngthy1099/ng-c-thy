@@ -1,0 +1,6 @@
+{
+  "name": "milk tea",
+  "description": "Website quản lý quán trà sữa milk tea với tính năng gọi món POS, quản lý menu, quản lý đơn hàng, quản lý kho nguyên liệu và thống kê doanh thu theo ngày.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
